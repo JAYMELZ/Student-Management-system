@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>📚 Student Task Tracker</h1>
+    <p>Manage your school tasks and deadlines easily.</p>
+</header>
+
+<main class="container">
+
+    <section class="summary">
+        <div class="summary-card">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Pending</h3>
+            <p id="pendingTasks">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Completed</h3>
+            <p id="completedTasks">0</p>
+        </div>
+    </section>
+
+    <section class="progress-section">
+        <h2>Task Progress</h2>
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+        <p id="progressText">0% Completed</p>
+    </section>
+
+    <section class="task-form">
+        <h2 id="formTitle">Add New Task</h2>
+
+        <form id="taskForm">
+
+            <input type="text" id="taskTitle"
+                placeholder="Enter task title" required>
+
+            <input type="text" id="taskSubject"
+                placeholder="Enter subject" required>
+
+            <label for="taskDate">Deadline:</label>
+            <input type="date" id="taskDate" required>
+
+            <button type="submit" id="submitBtn">
+                Add Task
+            </button>
+
+            <button type="button" id="cancelBtn"
+                class="cancel-btn" hidden>
+                Cancel Edit
+            </button>
+
+        </form>
+    </section>
+
+    <section class="task-list">
+
+        <h2>My Tasks</h2>
+
+        <div class="controls">
+            <input type="text" id="searchInput"
+                placeholder="Search tasks...">
+
+            <select id="filterStatus">
+                <option value="all">All Tasks</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+            </select>
+        </div>
+
+        <div id="taskContainer">
+            <!-- Tasks will appear here -->
+        </div>
+
+        <p id="emptyMessage">No tasks available. Add your first task!</p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Student Task Tracker System | IT213 Final Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
